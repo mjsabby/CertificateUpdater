@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <NoWarn>$(NoWarn);SYSLIB0057</NoWarn>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <PublishAot>true</PublishAot>
+    <PublishTrimmed>true</PublishTrimmed>
+    <TrimMode>Full</TrimMode>
+    <IlcTrimMetadata>true</IlcTrimMetadata>
+    <IlcOptimizationPreference>Size</IlcOptimizationPreference>
+    <IlcGenerateCompleteTypeMetadata>false</IlcGenerateCompleteTypeMetadata>
+    <IlcDisableReflection>true</IlcDisableReflection>
+    <IlcDisableStackTrace>true</IlcDisableStackTrace>
+    <EventSourceSupport>false</EventSourceSupport>
+    <IlcDisableExceptionMessages>true</IlcDisableExceptionMessages>
+    <IlcInvariantGlobalization>true</IlcInvariantGlobalization>
+    <DebuggerSupport>false</DebuggerSupport>
+    <MetadataUpdateSupport>false</MetadataUpdateSupport>
+    <PublishSingleFile>true</PublishSingleFile>
+    <StripSymbols>true</StripSymbols>
+  </PropertyGroup>
+</Project>
